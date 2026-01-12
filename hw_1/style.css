@@ -1,0 +1,132 @@
+  /* ===== RESET ===== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #ffffff;
+            font-family: "Times New Roman", serif;
+        }
+
+        /* ===== PAGE WRAPPER ===== */
+        .page {
+            width: 1000px;
+            margin: 40px auto;
+            border: 1px solid #cfcfcf;
+            padding: 20px;
+        }
+
+        /* ===== HEADER ===== */
+        .header {
+            background: #6b6b6b;
+            color: #ffffff;
+            text-align: center;
+            padding: 35px 0;
+            font-size: 42px;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        /* ===== NAV BAR ===== */
+        .nav {
+            background: #7a7a7a;
+            margin-top: 20px;
+            padding: 18px 0;
+            text-align: center;
+        }
+
+        .nav a {
+            color: #ffffff;
+            text-decoration: none;
+            margin: 0 60px;
+            font-size: 22px;
+            position: relative;
+            padding-bottom: 4px;
+        }
+
+        /* Hover underline effect */
+        .nav a::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 0;
+            height: 2px;
+            background: #ffffff;
+            transition: width 0.2s ease-in-out;
+        }
+
+        .nav a:hover::after {
+            width: 100%;
+        }
+
+
+        /* ===== CONTENT BOXES ===== */
+        .box {
+            border: 1px solid #d6d6d6;
+            margin-top: 30px;
+            padding: 30px;
+        }
+
+        /* ===== BLOG POST TITLE ===== */
+        .post-title {
+            text-align: center;
+            font-size: 36px;
+            font-weight: bold;
+        }
+
+        /* ===== PREVIEW ===== */
+        .preview {
+            font-size: 24px;
+        }
+
+        /* ===== POST LIST ===== */
+        .post-list {
+            list-style: none;
+        }
+
+        .post-list li {
+            font-size: 22px;
+            padding: 16px 0;
+            border-bottom: 1px solid #d6d6d6;
+        }
+
+        .post-list li:last-child {
+            border-bottom: none;
+        }
+
+         /* ===== FOOTER ===== */
+        .footer {
+            background: #7a7a7a;
+            margin-top: 20px;
+            padding: 18px 0;
+            text-align: center;
+        }
+
+        .footer a {
+            color: #ffffff;
+            text-decoration: none;
+            margin: 0 60px;
+            font-size: 22px;
+            position: relative;
+            padding-bottom: 4px;
+        }
+
+        /* Hover underline effect */
+        .footer a::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 0;
+            height: 2px;
+            background: #ffffff;
+            transition: width 0.2s ease-in-out;
+        }
+
+        .footer a:hover::after {
+            width: 100%;
+        }
+        
